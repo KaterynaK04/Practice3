@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сторінка з таблицею персоналу компанії</title>
+</head>
+<body>
+    <table border="1">
+       <header>Таблиця відділу персоналу</header>
+            <th>Відділи</th>
+            <th>Посади</th>
+            <th>Імена співробітників</th>
+            <th>Контактна інформація</th>
+            <th>нові вакансії</th>
+        </tr>
+        <tr class="It">
+            <td rowspan="3">з Іт відділу</td>
+            <td>менеджер</td>
+            <td>Максим</td>
+            <td>0663412867</td>
+        </tr>
+        <tr class="Web">
+            <td>Розробник сторінки</td>
+            <td>Вася</td>
+            <td>0756987245</td>
+        </tr>
+    </table>
+</body>
+</html>
